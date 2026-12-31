@@ -1,6 +1,6 @@
 module github.com/samber/slog-fluentd/v2
 
-go 1.21
+go 1.25.0
 
 require (
 	github.com/fluent/fluent-logger-golang v1.9.0
@@ -15,5 +15,5 @@ require (
 	github.com/samber/lo v1.53.0 // indirect
 	github.com/stretchr/testify v1.10.0 // indirect
 	github.com/tinylib/msgp v1.1.8 // indirect
-	golang.org/x/text v0.22.0 // indirect
+	golang.org/x/text v0.39.0 // indirect
 )
